@@ -1,5 +1,3 @@
-# ISO-27001-Resources
-Useful resources for anyone trying to get ISO 27001 Information Security ready.
 # Free ISO 27001 Resources for Small Businesses
 
 A collection of free templates, checklists, and guides to help small and medium-sized businesses navigate ISO 27001 information security certification — without the jargon or the enormous consulting fees.
@@ -10,14 +8,7 @@ Maintained by **[Alan Parker](https://iseoblue.com)**, ISO 27001 consultant and 
 
 ## What's in here?
 
-| Resource | Description |
-|---|---|
-| [ISO 27001 Glossary](./glossary.md) | Plain-English definitions of key ISO 27001 terms |
-| [Getting Started Checklist](./getting-started-checklist.md) | The first steps for any small business beginning the ISO 27001 journey |
-| [ISO 27001:2022 Clause Summary](./clause-summary.md) | A plain-English breakdown of every clause in the standard |
-| [Risk Assessment Template](./risk-assessment-template.md) | A simple framework for identifying and rating information security risks |
-
-*More resources added regularly.*
+This repository is growing. Resources planned and in progress include a plain-English ISO 27001 glossary, a getting started checklist for small businesses, a clause-by-clause summary of ISO 27001:2022, and a simple risk assessment template. Check back regularly or watch the repo to be notified when new files are added.
 
 ---
 
